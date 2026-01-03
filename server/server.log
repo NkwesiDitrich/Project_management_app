@@ -1,0 +1,35 @@
+
+> server@1.0.0 start
+> nodemon src/server.ts
+
+[33m[nodemon] 2.0.15[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts,json[39m
+[32m[nodemon] starting `ts-node src/server.ts`[39m
+/home/code/Project_management_app/server/node_modules/mongoose/lib/connection.js:807
+  const serverSelectionError = new ServerSelectionError();
+                               ^
+MongooseServerSelectionError: 
+    at NativeConnection.Connection.openUri (/home/code/Project_management_app/server/node_modules/mongoose/lib/connection.js:807:32)
+    at /home/code/Project_management_app/server/node_modules/mongoose/lib/index.js:342:10
+    at /home/code/Project_management_app/server/node_modules/mongoose/lib/helpers/promiseOrCallback.js:32:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (/home/code/Project_management_app/server/node_modules/mongoose/lib/helpers/promiseOrCallback.js:31:10)
+    at Mongoose._promiseOrCallback (/home/code/Project_management_app/server/node_modules/mongoose/lib/index.js:1181:10)
+    at Mongoose.connect (/home/code/Project_management_app/server/node_modules/mongoose/lib/index.js:341:20)
+    at Object.<anonymous> (/home/code/Project_management_app/server/src/server.ts:104:10)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Module.m._compile (/home/code/Project_management_app/server/node_modules/ts-node/src/index.ts:1455:23) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'localhost:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    logicalSessionTimeoutMinutes: undefined
+  },
+  code: undefined
+}
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
